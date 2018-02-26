@@ -5,7 +5,7 @@ The goal of Sprint 1 is to get the basic framework of the GUI and server connect
 
 ### Stories:
 The stories that will be worked on, including the tasks and criteria for completion of each, are as follows:
-* [As a user, I want an editor window so I can edit code on the R-IDE website.](https://github.com/SIU-CS/Red_Dusk-Production/issues/11)
+* Story 1: [As a user, I want an editor window so I can edit code on the R-IDE website.](https://github.com/SIU-CS/Red_Dusk-Production/issues/11)
   * Tasks: 
      1. [Make homepage](https://github.com/SIU-CS/Red_Dusk-Production/issues/22)
      2. [Make window resizable](https://github.com/SIU-CS/Red_Dusk-Production/issues/23)
@@ -18,7 +18,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 42 MPH
 
-* [As a user, I want to be able to create a R-IDE project, so that I can add them to my R-IDE account for later use.](https://github.com/SIU-CS/Red_Dusk-Production/issues/2)
+* Story 2: [As a user, I want to be able to create a R-IDE project, so that I can add them to my R-IDE account for later use.](https://github.com/SIU-CS/Red_Dusk-Production/issues/2)
   * Tasks: 
      1. [Be able to save the file on the server](https://github.com/SIU-CS/Red_Dusk-Production/issues/26)
      2. [Be able to link project on server to account holder](https://github.com/SIU-CS/Red_Dusk-Production/issues/27)
@@ -29,7 +29,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 30 MPH
 
-* [As a user, I want to be able to send my files to the server and request a compilation/interpretation so that I can get the results displayed in console](https://github.com/SIU-CS/Red_Dusk-Production/issues/9).
+* Story 3: [As a user, I want to be able to send my files to the server and request a compilation/interpretation so that I can get the results displayed in console](https://github.com/SIU-CS/Red_Dusk-Production/issues/9).
   * Tasks: 
      1. [Send R output file to client via website](https://github.com/SIU-CS/Red_Dusk-Production/issues/29)
   * Completion Requirements:
@@ -39,7 +39,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 20 MPH
 
-* [As a user, I want to be able to save my current R-IDE project as a *.R file, so I can have a personal copy saved locally.](https://github.com/SIU-CS/Red_Dusk-Production/issues/3)
+* Story 4: [As a user, I want to be able to save my current R-IDE project as a *.R file, so I can have a personal copy saved locally.](https://github.com/SIU-CS/Red_Dusk-Production/issues/3)
   * Tasks:
      1. [Interactable to save .R file](https://github.com/SIU-CS/Red_Dusk-Production/issues/30)
      2. [Popup menu to browse save location for file](https://github.com/SIU-CS/Red_Dusk-Production/issues/31)
@@ -50,7 +50,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 20 MPH
 
-* [As a server, I want to be able to receive code input from the website, so that I can compile and execute the R script.](https://github.com/SIU-CS/Red_Dusk-Production/issues/10)
+* Story 5: [As a server, I want to be able to receive code input from the website, so that I can compile and execute the R script.](https://github.com/SIU-CS/Red_Dusk-Production/issues/10)
   * Tasks: 
      1. [Pick technology to act as R Interpreter/Compiler](https://github.com/SIU-CS/Red_Dusk-Production/issues/33)
      2. [Pick technology for the server](https://github.com/SIU-CS/Red_Dusk-Production/issues/34)
@@ -63,7 +63,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 80 MPH
 
-* [As a user, I want to be able to create an account, so that I can login to the R-IDE website.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
+* Story 6: [As a user, I want to be able to create an account, so that I can login to the R-IDE website.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
   * Tasks: 
      1. [Setup database for login info](https://github.com/SIU-CS/Red_Dusk-Production/issues/36)
      2. [Hashing password and info](https://github.com/SIU-CS/Red_Dusk-Production/issues/37)
@@ -77,7 +77,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 50 MPH
 
-* [As a user, I want a console window, so I can see results to the code I am writing.](https://github.com/SIU-CS/Red_Dusk-Production/issues/12)
+* Story 7: [As a user, I want a console window, so I can see results to the code I am writing.](https://github.com/SIU-CS/Red_Dusk-Production/issues/12)
   * Tasks: 
      1. [Create textbox and implement it on the webpage](https://github.com/SIU-CS/Red_Dusk-Production/issues/39)
      2. [Resizing window to fit screen](https://github.com/SIU-CS/Red_Dusk-Production/issues/40)
