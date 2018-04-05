@@ -41,7 +41,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 90 MPH
 
-* Story 4: [As a user, I want to have syntax highlighting, so that I can see errors in my code without having to compile and interpret.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
+* Story 4: [As a user, I want to have syntax highlighting, so that I can see errors in my code without having to compile and interpret.](https://github.com/SIU-CS/Red_Dusk-Production/issues/50)
   * Tasks: 
      1. [Highlighting in editor](https://github.com/SIU-CS/Red_Dusk-Production/issues/36)
      2. [Dynamically checks for errors](https://github.com/SIU-CS/Red_Dusk-Production/issues/37)
@@ -54,7 +54,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 50 MPH
 
-* Story 5: [As a server, I want to be able to encrypt user data, so that I can help gaurantee privacy and security of user's personal information.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
+* Story 5: [As a server, I want to be able to encrypt user data, so that I can help gaurantee privacy and security of user's personal information.](https://github.com/SIU-CS/Red_Dusk-Production/issues/19)
   * Tasks: 
      1. [Data encrypted when saved in server](https://github.com/SIU-CS/Red_Dusk-Production/issues/19)
      2. [Personal user information encrypted before being sent](https://github.com/SIU-CS/Red_Dusk-Production/issues/19)
@@ -66,7 +66,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 35 MPH
 
-* Story 6: [As a user, I want to be able to access an Account Page, so that I can change my settings and account information.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
+* Story 6: [As a user, I want to be able to access an Account Page, so that I can change my settings and account information.](https://github.com/SIU-CS/Red_Dusk-Production/issues/51)
   * Tasks: 
      1. [Account Page button](https://github.com/SIU-CS/Red_Dusk-Production/issues/32)
      2. [Reset Password option](https://github.com/SIU-CS/Red_Dusk-Production/issues/38)
@@ -78,7 +78,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 50 MPH
 
-* Story 7: [As a user, I want to have a My-RIDEs Page, so that I can have easy access to my R-IDE projects.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
+* Story 7: [As a user, I want to have a My-RIDEs Page, so that I can have easy access to my R-IDE projects.](https://github.com/SIU-CS/Red_Dusk-Production/issues/52)
   * Tasks: 
      1. [My-RIDEs Page button](https://github.com/SIU-CS/Red_Dusk-Production/issues/44)
      2. [Store information about R-IDEs](https://github.com/SIU-CS/Red_Dusk-Production/issues/45)
@@ -90,7 +90,7 @@ The stories that will be worked on, including the tasks and criteria for complet
   * Story Rank:
      1. 50 MPH
 
-* Story 8: [As a user, I want to import datafiles with my R script, so that I can manipulate the data within the interpretation.](https://github.com/SIU-CS/Red_Dusk-Production/issues/1)
+* Story 8: [As a user, I want to import datafiles with my R script, so that I can manipulate the data within the interpretation.](https://github.com/SIU-CS/Red_Dusk-Production/issues/53)
   * Tasks: 
      1. [Ability to Import](https://github.com/SIU-CS/Red_Dusk-Production/issues/47)
      2. [Data from files can be used by editor](https://github.com/SIU-CS/Red_Dusk-Production/issues/48)
